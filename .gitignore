@@ -1,0 +1,4 @@
+*.wkbackup
+*.wkchild
+*.zip
+.DS_Store
